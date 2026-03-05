@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wedding Material Entry</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='materials.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="material-card">
+
+        <h1>🌸 Wedding Decor Materials</h1>
+        <p class="subtitle">Enter Event Type & Material Inputs</p>
+
+        <!-- DIRECT REDIRECT TO AI ESTIMATION -->
+        <form method="POST" action="/estimate">
+
+            <label>Event Type</label>
+            <select name="event">
+                <option value="Wedding">Wedding</option>
+                <option value="Reception">Reception</option>
+                <option value="Engagement">Engagement</option>
+                <option value="Birthday">Birthday</option>
+            </select>
+
+            <h3>Material Inputs</h3>
+
+            <div class="input-grid">
+                <input type="number" name="flowers" placeholder="🌹 Flowers Qty">
+                <input type="number" name="lights" placeholder="💡 Lights Qty">
+                <input type="number" name="fabric" placeholder="🧵 Fabric Qty">
+                <input type="number" name="clothes" placeholder="👗 Clothes Qty">
+            </div>
+
+            <button type="submit">
+                🤖 Send to AI Estimation
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

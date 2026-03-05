@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wedding Reports</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='reports.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📊 Wedding Decor Reports</h1>
+
+    <!-- SUMMARY CARDS -->
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Events</h3>
+            <p>{{ total_events }}</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Material Cost</h3>
+            <p>₹ {{ total_material }}</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Revenue</h3>
+            <p>₹ {{ total_revenue }}</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Profit</h3>
+            <p>₹ {{ total_profit }}</p>
+        </div>
+
+    </div>
+
+    <!-- TABLE -->
+    <h2>Event Wise Report</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Event</th>
+            <th>Material</th>
+            <th>Labour</th>
+            <th>Total</th>
+            <th>Date</th>
+        </tr>
+
+        {% for r in reports %}
+        <tr>
+            <td>{{ r[0] }}</td>
+            <td>{{ r[1] }}</td>
+            <td>₹ {{ r[2] }}</td>
+            <td>₹ {{ r[3] }}</td>
+            <td>₹ {{ r[4] }}</td>
+            <td>{{ r[5] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</div>
+
+</body>
+</html>

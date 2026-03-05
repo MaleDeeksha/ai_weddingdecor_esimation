@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Estimation Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='estimate.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="result-card">
+
+        <h1>🤖 AI Material Estimation</h1>
+        <p class="subtitle">Final Cost Calculation</p>
+
+        <div class="cost-box">
+
+            <div class="row">
+                <span>Material Cost</span>
+                <span>₹ {{ material_cost }}</span>
+            </div>
+
+            <div class="row">
+                <span>Labour (15%)</span>
+                <span>₹ {{ labour }}</span>
+            </div>
+
+            <div class="row">
+                <span>Delivery (5%)</span>
+                <span>₹ {{ delivery }}</span>
+            </div>
+
+            <div class="row">
+                <span>Profit (20%)</span>
+                <span>₹ {{ profit }}</span>
+            </div>
+
+        </div>
+
+        <div class="final-total">
+            FINAL ESTIMATION = ₹ {{ final_total }}
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
