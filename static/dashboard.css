@@ -1,0 +1,83 @@
+/* BACKGROUND */
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#f5f7fa,#e4ecf7);
+}
+
+/* MAIN LAYOUT */
+.dashboard{
+    display:flex;
+    height:100vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:250px;
+    background:#111827;
+    color:white;
+    padding:25px;
+    box-shadow:4px 0 20px rgba(0,0,0,0.2);
+}
+
+.sidebar h2{
+    margin-bottom:30px;
+    font-size:24px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    margin:10px 0;
+    background:#1f2937;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#2563eb;
+    transform:translateX(5px);
+}
+
+/* MAIN AREA */
+.main{
+    flex:1;
+    padding:40px;
+}
+
+.main h1{
+    margin:0;
+    font-size:32px;
+}
+
+.subtitle{
+    color:gray;
+    margin-top:5px;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    flex:1;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    margin-top:0;
+}

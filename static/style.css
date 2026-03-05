@@ -1,0 +1,63 @@
+/* ===== BODY BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Wedding background image */
+    background: url("https://images.unsplash.com/photo-1522673607200-164d1b6ce486") no-repeat center center/cover;
+}
+
+/* ===== LOGIN BOX ===== */
+.login-container {
+    width: 350px;
+    padding: 40px;
+    border-radius: 20px;
+
+    /* Glass effect */
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* TITLE */
+.login-container h2 {
+    color: #fff;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* INPUTS */
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* BUTTON */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background: #e63956;
+    transform: scale(1.03);
+}
